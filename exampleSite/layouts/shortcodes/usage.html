@@ -1,0 +1,22 @@
+<p>By default, featherlight acts on all elements using the 'data-featherlight' attribute. An element with this attribute triggers the lightbox. The value of the attribute acts as selector for an element that's opened as lightbox.</p>
+
+<p>
+<a href="#" data-featherlight="#mylightbox">Open element in lightbox</a>
+<div id="mylightbox">This div will be opened in a lightbox</div>
+</p>
+
+<p>Featherlight is smart. 'data-featherlight' can also contain a link to an image, an ajax-url or even DOM code:</p>
+
+<p>
+<a href="#" data-featherlight="myimage.png">Open image in lightbox</a>
+<a href="#" data-featherlight="myhtml.html .selector">Open ajax content in lightbox</a>
+<a href="#" data-featherlight="<p>Fancy DOM Lightbox!</p>">Open some DOM in lightbox</a>
+</p>
+
+it also works with links using href and the "image" and "ajax" keywords (this can also be manually set with the configuration options like {image: 'photo.jpg'} or {type: 'image'}):
+
+<a href="myimage.png" data-featherlight="image">Open image in lightbox</a>
+<a href="myhtml.html .selector" data-featherlight="ajax">Open ajax content in lightbox</a>
+<a href="#" data-featherlight-ajax="myhtml.html .selector">Open ajax content in lightbox</a>
+<a href="#" data-featherlight="myhtml.html .selector" data-featherlight-type="ajax">Open ajax content in lightbox</a>
+By default, Featherlight initializes all elements matching $.featherlight.autoBind on document ready. If you want to prevent this, set $.featherlight.autoBind to false before the DOM is ready.

@@ -1,0 +1,28 @@
+{
+  "htmlElements": {
+    "tags": [
+      "a",
+      "article",
+      "body",
+      "button",
+      "code",
+      "div",
+      "h1",
+      "head",
+      "header",
+      "html",
+      "meta",
+      "p",
+      "pre",
+      "script",
+      "title"
+    ],
+    "classes": [
+      "title"
+    ],
+    "ids": [
+      "mylightbox",
+      "usage"
+    ]
+  }
+}
