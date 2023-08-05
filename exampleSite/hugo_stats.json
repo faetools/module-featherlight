@@ -4,21 +4,29 @@
       "a",
       "article",
       "body",
-      "button",
-      "code",
       "div",
       "h1",
       "head",
       "header",
       "html",
+      "link",
       "meta",
       "p",
-      "pre",
       "script",
       "title"
     ],
     "classes": [
-      "title"
+      "featherlight",
+      "featherlight-close",
+      "featherlight-close-icon",
+      "featherlight-content",
+      "featherlight-iframe",
+      "featherlight-image",
+      "featherlight-inner",
+      "foo",
+      "lightbox",
+      "title",
+      "with-featherlight"
     ],
     "ids": [
       "mylightbox",

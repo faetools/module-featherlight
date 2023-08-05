@@ -2,21 +2,30 @@
 
 <p>
 <a href="#" data-featherlight="#mylightbox">Open element in lightbox</a>
-<div id="mylightbox">This div will be opened in a lightbox</div>
+<div id="mylightbox" class="lightbox">This div will be opened in a lightbox</div>
 </p>
 
-<p>Featherlight is smart. 'data-featherlight' can also contain a link to an image, an ajax-url or even DOM code:</p>
+{{ partial "featherlight/init" . }}
 
-<p>
-<a href="#" data-featherlight="myimage.png">Open image in lightbox</a>
-<a href="#" data-featherlight="myhtml.html .selector">Open ajax content in lightbox</a>
-<a href="#" data-featherlight="<p>Fancy DOM Lightbox!</p>">Open some DOM in lightbox</a>
-</p>
+<p class="foo">Featherlight is smart. 'data-featherlight' can also contain a link to an image, an ajax-url or even DOM code:</p>
 
-it also works with links using href and the "image" and "ajax" keywords (this can also be manually set with the configuration options like {image: 'photo.jpg'} or {type: 'image'}):
+<p><a href="#" data-featherlight="puppy.jpg">Open image in lightbox</a></p>
 
-<a href="myimage.png" data-featherlight="image">Open image in lightbox</a>
-<a href="myhtml.html .selector" data-featherlight="ajax">Open ajax content in lightbox</a>
-<a href="#" data-featherlight-ajax="myhtml.html .selector">Open ajax content in lightbox</a>
-<a href="#" data-featherlight="myhtml.html .selector" data-featherlight-type="ajax">Open ajax content in lightbox</a>
-By default, Featherlight initializes all elements matching $.featherlight.autoBind on document ready. If you want to prevent this, set $.featherlight.autoBind to false before the DOM is ready.
+<p><a href="#" data-featherlight="index.html .foo">Open ajax content in lightbox</a></p>
+
+<p><a href="#" data-featherlight="<p>Fancy DOM Lightbox!</p>">Open some DOM in lightbox</a></p>
+
+<p>It also works with links using href and the "image" and "ajax" keywords (this can also be manually set with the configuration options like {image: 'photo.jpg'} or {type: 'image'}):</p>
+
+<p><a href="puppy.jpg" data-featherlight="image">Open image in lightbox</a></p>
+
+<p><a href="index.html .foo" data-featherlight="ajax">Open ajax content in lightbox</a></p>
+
+{{/*
+	NOTE: This doesn't work for some reason.
+	<p><a href="#" data-featherlight-ajax="index.html .foo">Open ajax content in lightbox</a></p>
+*/}}
+
+<p><a href="#" data-featherlight="index.html .foo" data-featherlight-type="ajax">Open ajax content in lightbox</a></p>
+
+<p>By default, Featherlight initializes all elements matching $.featherlight.autoBind on document ready. If you want to prevent this, set $.featherlight.autoBind to false before the DOM is ready.</p>
