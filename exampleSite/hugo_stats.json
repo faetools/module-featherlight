@@ -9,24 +9,15 @@
       "head",
       "header",
       "html",
-      "link",
       "meta",
       "p",
       "script",
       "title"
     ],
     "classes": [
-      "featherlight",
-      "featherlight-close",
-      "featherlight-close-icon",
-      "featherlight-content",
-      "featherlight-iframe",
-      "featherlight-image",
-      "featherlight-inner",
       "foo",
       "lightbox",
-      "title",
-      "with-featherlight"
+      "title"
     ],
     "ids": [
       "mylightbox",
