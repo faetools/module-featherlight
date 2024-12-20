@@ -1,3 +1,3 @@
-# github.com/faetools/module-css-bundler v0.0.0-20240306145130-8c5ebbc6f563
-# github.com/faetools/module-jquery v0.0.0-20240306145116-145ecb4e575b
-# github.com/faetools/module-js-bundler v0.0.0-20240306145106-95ba937eb634
+# github.com/faetools/module-css-bundler v0.0.0-20241220163140-51d390a3d865
+# github.com/faetools/module-jquery v0.0.0-20241220162651-b5c36c887ea1
+# github.com/faetools/module-js-bundler v0.0.0-20241220162225-b23cd970e527

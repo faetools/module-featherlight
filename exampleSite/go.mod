@@ -1,6 +1,6 @@
 module github.com/faetools/module-featherlight/exampleSite
 
-go 1.20
+go 1.23.2
 
 replace github.com/faetools/module-featherlight => ../
 
