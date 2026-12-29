@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module that adds the Featherlight lightbox to a site.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261229175636-f76dfc8bb70b",
+	"devtoolVersion": "v0.0.0-20261229190914-d86fc817d2cb",
 	"kind": "hugo",
 	"reviewed": "2026-12-29T01:09:44Z",
 	"private": true,
