@@ -23,10 +23,9 @@ image, content loaded with ajax and HTML given in an attribute.
 
 <p><a href="index.html .foo" data-featherlight="ajax">Open ajax content in lightbox</a></p>
 
-{{/*
-	NOTE: This doesn't work for some reason.
-	<p><a href="#" data-featherlight-ajax="index.html .foo">Open ajax content in lightbox</a></p>
-*/}}
+<p>An attribute of its own for the kind works too, but only next to an empty 'data-featherlight', as that is what featherlight looks for:</p>
+
+<p><a href="#" data-featherlight data-featherlight-ajax="index.html .foo">Open ajax content in lightbox</a></p>
 
 <p><a href="#" data-featherlight="index.html .foo" data-featherlight-type="ajax">Open ajax content in lightbox</a></p>
 
