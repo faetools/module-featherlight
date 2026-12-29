@@ -31,6 +31,8 @@
 <p>It also works with links using href and the "image" and "ajax" keywords (this can also be manually set with the configuration options like {image: 'photo.jpg'} or {type: 'image'}):</p>
 <p><a href="puppy.jpg" data-featherlight="image">Open image in lightbox</a></p>
 <p><a href="index.html .foo" data-featherlight="ajax">Open ajax content in lightbox</a></p>
+<p>An attribute of its own for the kind works too, but only next to an empty 'data-featherlight', as that is what featherlight looks for:</p>
+<p><a href="#" data-featherlight data-featherlight-ajax="index.html .foo">Open ajax content in lightbox</a></p>
 <p><a href="#" data-featherlight="index.html .foo" data-featherlight-type="ajax">Open ajax content in lightbox</a></p>
 <p>By default, Featherlight initializes all elements matching $.featherlight.autoBind on document ready. If you want to prevent this, set $.featherlight.autoBind to false before the DOM is ready.</p>
 <hr>
