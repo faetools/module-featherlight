@@ -7,6 +7,6 @@ replace github.com/faetools/module-featherlight => ../
 require (
 	github.com/faetools/module-css-bundler v0.0.0-20261230050145-913b9a8c7b98 // indirect
 	github.com/faetools/module-featherlight v0.0.0-20230805003926-de95c3c8f910 // indirect
-	github.com/faetools/module-jquery v0.0.0-20261229204703-d95a009c8cdc // indirect
-	github.com/faetools/module-js-bundler v0.0.0-20261229204618-ed25bcf46d45 // indirect
+	github.com/faetools/module-jquery v0.0.0-20261230230210-42d1d667e508 // indirect
+	github.com/faetools/module-js-bundler v0.0.0-20261230223856-ff1d327f608e // indirect
 )
